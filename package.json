@@ -1,0 +1,34 @@
+{
+  "type": "module",
+  "bin": {
+    "weather": "./build/index.js"
+  },
+  "name": "weather.mcp",
+  "version": "1.0.0",
+  "description": "A simple MCP Server to get the weather",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "files": ["build"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ericsmithedje/weather.mcp.git"
+  },
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ericsmithedje/weather.mcp/issues"
+  },
+  "homepage": "https://github.com/ericsmithedje/weather.mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "typescript": "^5.9.3"
+  }
+}
